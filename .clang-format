@@ -1,0 +1,49 @@
+BasedOnStyle: LLVM
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+ColumnLimit: 120
+
+BreakBeforeBraces: Allman
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Empty
+AllowShortCaseLabelsOnASingleLine: false
+
+AllowShortFunctionsOnASingleLine: All
+AllowShortLambdasOnASingleLine: Inline
+
+LambdaBodyIndentation: OuterScope
+BraceWrapping:
+  BeforeLambdaBody: true
+
+PointerAlignment: Left
+ReferenceAlignment: Left
+DerivePointerAlignment: false
+
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpaceInEmptyParentheses: false
+
+NamespaceIndentation: All
+IndentCaseLabels: false
+IndentCaseBlocks: true
+
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations:
+  Enabled: true
+AlignOperands: Align
+AlignAfterOpenBracket: Align
+
+Cpp11BracedListStyle: true
+
+SortIncludes: false
+
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1
+
+IndentPPDirectives: BeforeHash
+
+AlwaysBreakTemplateDeclarations: Yes

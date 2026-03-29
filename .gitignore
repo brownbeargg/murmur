@@ -1,0 +1,7 @@
+# CMAKE
+CMakePresets.json
+build/
+.cache/
+
+# output
+transcript.txt
